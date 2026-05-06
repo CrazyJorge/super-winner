@@ -15,9 +15,8 @@ STOPS = [
     {"id": 556, "name": "Zona Universitaria"},
     {"id": 516, "name": "Carlos III - Numancia"},
     {"id": 519, "name": "Pl Joaquim Figueres"},
-    # TODO: find two stops from your own life and add them here
-    # {"id": ???, "name": "Your stop name"},
-    # {"id": ???, "name": "Your stop name"},
+    {"id": 937, "name": "Pl Kennedy"},
+    {"id": 1360, "name": "Pl Bonanova"},
 ]
 
 AMB_STOPS = [
